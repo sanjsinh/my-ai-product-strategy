@@ -1,19 +1,19 @@
 # The Prototype Bet
 
 ## What I Built
-<!-- One sentence: what does this prototype demonstrate? -->
+A responsive collaboration workspace that turns messages, email, tasks, and calendars into a prioritized daily plan, meeting prep, and daily and weekly reflections.
 
 ## Tool Used
-<!-- v0 / Cursor / Lovable / other -->
+Codex
 
 ## Prototype Link
-<!-- Paste the shareable URL -->
+[Open the interactive prototype](https://sanjsinh.github.io/my-ai-product-strategy/01-the-bet/prototype.html)
 
 ## AI Value Archetype
-<!-- Automator / Copilot / Oracle / Creator / Orchestrator -->
+Creator
 
 ## The Bet in One Sentence
-<!-- What you're building, for whom, why now -->
+
 
 ## Kill Criteria
-<!-- When would you stop? What evidence would kill this bet? -->
+
