@@ -13,7 +13,7 @@ Codex
 Creator
 
 ## The Bet in One Sentence
-
+Knowledge workers can turn fragmented messages, tasks, and meetings into focused progress with an AI collaborator that organizes context, prepares them for conversations, and keeps work moving.**
 
 ## Kill Criteria
-
+Kill the bet if, after a pilot, knowledge workers don’t regularly use the daily brief and meeting prep, or if these features fail to measurably improve task completion and follow-through.**
