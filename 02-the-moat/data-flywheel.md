@@ -12,23 +12,23 @@
 | **Domain Context** | Does usage in one area improve quality in adjacent areas? | Siloed | Cross-domain transfer | __/5 |
 | **Network** | Does each new user / team make the product better for everyone? | Isolated | Strong network effects | __/5 |
 
-### Correction Loop - __/5
+### Correction Loop - _1_/5
 **What you capture today:**
 **How it compounds:**
 
-### Preference Loop - __/5
+### Preference Loop - _1_/5
 **What you capture today:**
 **How it compounds:**
 
-### Domain Context Loop - __/5
+### Domain Context Loop - _2_/5
 **What you capture today:**
 **How it compounds:**
 
-### Network Loop - __/5
+### Network Loop - _1_/5
 **What you capture today:**
 **How it compounds:**
 
-**Total Flywheel Score: __/20**
+**Total Flywheel Score: _5_/20**
 **Weakest Loop:**
 **Fix for weakest loop:**
 
