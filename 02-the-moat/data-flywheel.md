@@ -14,18 +14,22 @@
 
 ### Correction Loop - _1_/5
 **What you capture today:**
+Not yet.  AI-generated briefs and meeting prep are there, but users can’t correct those outputs or give feedback that’s saved and reused
 **How it compounds:**
 
 ### Preference Loop - _1_/5
 **What you capture today:**
+It presents personalized content in the prototype, but doesn’t learn or retain individual or team preferences over time.
 **How it compounds:**
 
 ### Domain Context Loop - _2_/5
 **What you capture today:**
+It brings messages, tasks, and meetings together, so shared context could improve brief quality and meeting prep
 **How it compounds:**
 
 ### Network Loop - _1_/5
 **What you capture today:**
+It does not have cross-team learning or shared improvements; each team’s data and preferences appear siloed
 **How it compounds:**
 
 **Total Flywheel Score: _5_/20**
