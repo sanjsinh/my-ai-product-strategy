@@ -23,8 +23,11 @@
 ## Pricing Model
 
 **Current pricing:**
+$2.35 per user per month
 **Proposed AI pricing:**
+$9.35 per user month
 **Model:** seat-based / usage-based / outcome-based / hybrid
+seat based
 
 ## Stress Tests
 
