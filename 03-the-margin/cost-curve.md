@@ -28,11 +28,13 @@
 
 ## Stress Tests
 
-| Scenario | Impact on Margin | Response |
-|----------|-----------------|----------|
-| Inference costs 3x | | |
-| Heaviest segment doubles | | |
-| Model provider raises prices 50% | | |
+| Scenario | Impact on Margins | Response |
+|---|---:|---|
+| Base usage | $1.87 / user / month | Pilot and measure actual input/output tokens by feature |
+| Inference volume or rates 3× | ~$3.71 / user / month | Enforce context limits, reuse event extraction, cache repeated context where safe, and cap frontier routing |
+| Contextual-assistant segment doubles | ~$2.31 / user / month | Add per-seat usage visibility and define a generous included allowance |
+| Provider token prices rise 50% | ~$2.33 / user / month | Keep routing provider-neutral and re-benchmark small/mid alternatives |
+
 
 ## Board One-Pager
 <!-- Before/After: Old SaaS revenue vs. AI usage revenue for your product -->
