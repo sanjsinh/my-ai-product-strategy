@@ -38,13 +38,13 @@ Pricing Strategy
 - Strategy posture: Maximize
 - Pricing model: Seat / Access
 - Unit of work metered: number of briefs generated
-- Base fee ($/month): 1.87
-- Price per unit: $2.99
-- Estimated units/user/month: 100
-- Implied revenue/user/month: $300.87
+- Base fee ($/month): 9.35
+- Price per unit: $0.43
+- Estimated units/user/month: 22
+- Implied revenue/user/month: $18.81
 
 Decision Note
-Why this pricing structure fits the buyer and the value delivered: ·
+Why this pricing structure fits the buyer and the value delivered: A **per-seat base fee with included Workday Briefs and meeting prep** fits knowledge workers because it gives them predictable monthly pricing for daily coordination. An optional per-unit charge can cover unusually high usage while tying extra spend to work delivered. The product’s value is measured in clearer priorities, better-prepared meetings, and faster follow-through—not raw AI tokens.
 
 ## Stress Tests
 
