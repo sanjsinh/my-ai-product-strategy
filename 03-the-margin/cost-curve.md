@@ -32,6 +32,20 @@ $9.35 per user month
 
 seat based
 
+Pricing Strategy Block, Module 3
+
+Pricing Strategy
+- Strategy posture: Maximize
+- Pricing model: Seat / Access
+- Unit of work metered: number of briefs generated
+- Base fee ($/month): 1.87
+- Price per unit: $2.99
+- Estimated units/user/month: 100
+- Implied revenue/user/month: $300.87
+
+Decision Note
+Why this pricing structure fits the buyer and the value delivered: ·
+
 ## Stress Tests
 
 | Scenario | Impact on Margins | Response |
