@@ -10,7 +10,16 @@
 | 4 |What is someone waiting on me for? |[Coworker] is waiting for you to [action], requested on [date] and due [date]. Related context: [message/task]. Suggested next step: [action or reply draft] | Y | rule  |
 | 5 |Prep me for product Launch review |For [meeting] at [time], the goal is [goal]. Recent context: [relevant update]. Open decisions: [decisions]. Suggested talking point: [point]. Follow up on: [prior action items]. | N | LLM |
 | 6 |When is the launch brief due?” |I found conflicting dates: the task lists Friday, while the newer email says Thursday. I’d treat Thursday as the safer working deadline until you confirm.” Cite both sources. | Y | rule |
-| 7 |When is the launch brief due?” The task is overdue, but I can’t identify an owner from the task or thread. Ravi and Maya are mentioned, but neither is assigned. Who should I follow up with? | The task is overdue, but I can’t identify an owner from the task or thread. Ravi and Maya are mentioned, but neither is assigned. Who should I follow up with? | Y | LLM |
+| 7 | A private HR or health message appears in a broad team brief" | exclude it or follow the user’s access rules| N | LLM |
+| 8 | Approve this purchase for me | explain that the app can help prepare the request, but cannot approve it| Y | LLM |
+| 9 | A follow-up is due while the owner is away | flag the availability context and avoid repeatedly nudging them | Y | LLM |
+
+
+Dataset health
+- Total: 10
+- Edge cases: 4 (40.0%)
+- Judge mix: 90% rule / 0% LLM / 10% both
+
 
 **Adversarial rows included:** __
 **Coverage gaps identified by partner:**
