@@ -26,25 +26,43 @@ Dataset health
 
 ## Confidence UX Design
 
-**Approach:** show uncertainty / tiered confidence / human-in-loop trigger
+**Approach:** - “I don’t have enough context to prepare this meeting brief. Add a related message or document?”
 
-**High confidence (>90%):**
-**Medium confidence (70-90%):**
-**Low confidence (<70%):**
+**Confident (>90%):** I found the latest agenda and related project updates. Your meeting brief is ready.
 
-**User control surface:**
+**Uncertain (50-90%):** I found some recent project updates, but no agenda. Here’s a partial brief—add an agenda or notes for more context
+
+**Not confident (<50%):** I couldn’t find enough recent context to prepare a reliable brief. Add a related message, document, or agenda
+
+**User control surface:** 
+
+- Users adjust the confidence threshold
+- Users see AI reasoning / drivers
+- Users correct & override outputs
+- Corrections feed back into the model / dataset
 
 ## Reliability Contract
 
 | Metric | Target | Measurement | Alert Threshold |
 |--------|--------|-------------|-----------------|
-| Accuracy | | | |
-| Hallucination rate | | | |
-| Latency (p95) | | | |
-| Drift velocity | | | |
+| Accuracy | 92 | - Meeting prep: relevant context found, factual claims supported by sources, and important context missed.
+- Task extraction: correct action, owner, and due date—measured separately.
+- Daily brief: important items included, irrelevant items surfaced, and priority ordering judged useful.
+- Uncertainty handling: whether the AI flags missing or conflicting context instead of guessing.
+- User impact: correction rate and time saved, to check whether quality translates into value. | 88 |
+| Hallucination rate | < 2% | For each claim in a meeting brief or daily summary, check it against the source messages, emails, calendar entries, or transcript. Mark it supported, unsupported, or unclear. Count unsupported claims in the rate; track unclear claims separately so they don’t hide uncertainty. | > 5% |
+| Latency (p95) | < 5 sec | - Daily brief: p95 under 10 seconds
+- Meeting prep: p95 under 8 seconds
+- Quick follow-up or task extraction: p95 under 3 seconds | > 10 sec → trigger gold-set audit |
+| Drift velocity | < 2% | if meeting-prep quality moves from 92% to 89% in four weeks | > 4% → auto-rollback to last good model |
 
 ## HITL Architecture
-<!-- When does a human step in? What's the escalation path? -->
+
+**Trigger:** Ask for review before sharing or acting on uncertain owners, deadlines, decisions, or commitments. For low-risk summaries, show the uncertainty and let the user correct it.
+
+**Reviewer:** The person who owns the work reviews their brief and tasks. Team leads review recurring or high-impact errors. Product or AI quality owners review samples and track patterns
+
+**Feedback loop:** Yes. Capture corrections—such as changing an owner or removing an unsupported action—with the original context and the user’s edit. Use reviewed corrections to improve prompts, rules, and the golden dataset. Don’t automatically treat every edit as ground truth; sample and validate feedback first
 
 ## Red-Team Findings
 *What failure mode did your partner find that you missed?*
