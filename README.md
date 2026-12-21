@@ -51,14 +51,18 @@
 
 **Will this make money or bleed it?**
 
-- **Gross Margin (current):**
-- **Gross Margin (AI-adjusted):**
+- **Gross Margin (current):** 75%
+- **Gross Margin (AI-adjusted):**  80%
 - **Pricing Model:** seat-based
 - **Pricing Today → Tomorrow:** $2.35 per user per month → $9.35 per user month
-- **Total AI COGS / unit:**
-- **Cascading Strategy:**
-- **Net Margin Shift:**
-- **Break-even at:**
+- **Total AI COGS / unit:** $1.87
+- **Cascading Strategy:**  **Triage model:** Small tier for message/email classification, urgency, task extraction, due dates, and follow-up matching.
+- **Primary model:** Mid tier for daily and weekly briefs, meeting prep, contextual Q&A, and response drafts.
+- **Frontier model:** Escalate only ambiguous or complex multi-source requests; baseline assumes 3 of 10 contextual requests per user/month.
+- **Routing rule:** Rules first; small model for extraction; mid model for user-facing synthesis; frontier only if confidence is low, sources conflict, or the request requires multi-step reasoning. Do not send every message or meeting through the frontier model.
+- **Expected cascade ratio:** About 3 frontier calls per user/month in the baseline. They are ~3.3% of modeled input tokens; keep the frontier share below 5% of total tokens unless usage evidence shows a quality need
+- **Net Margin Shift:** 75% -> 80%
+- **Break-even at:** 
 
 → Details: [`03-the-margin/`](03-the-margin/)
 
