@@ -37,11 +37,11 @@
 
 **Why this won't get copied in 6 months.**
 
-- **Data Flywheel Score:**
-- **Weakest Loop:** **Fix for weakest loop:**
-- **Top Encroachment Threat:** **Vector:**
-- **Encroachment Defense:** ---
-- **Vendor Portability:** _(add: Ready / Partial / Locked)_
+- **Data Flywheel Score:** _15_/20
+- **Weakest Loop:** Domain Context Loop, Network Loop (3/5) **Fix for weakest loop:** Stress test
+- **Top Encroachment Threat:** Microsoft Teams **Vector:** Meeting summaries and Task suggestions
+- **Encroachment Defense:** My best defense is to prove that the product improves cross-workflow follow-through: it reliably connects messages, meetings, and tasks, shows what needs attention, and helps users close commitments.
+- **Vendor Portability:** _(add: Ready / Partial / Locked)_ Ready
 
 → Details: [`02-the-moat/`](02-the-moat/)
 
@@ -53,7 +53,7 @@
 
 - **Gross Margin (current):**
 - **Gross Margin (AI-adjusted):**
-- **Pricing Model:** seat-based / usage-based / outcome-based / hybrid
+- **Pricing Model:** seat-based
 - **Pricing Today → Tomorrow:** $2.35 per user per month → $9.35 per user month
 - **Total AI COGS / unit:**
 - **Cascading Strategy:**
