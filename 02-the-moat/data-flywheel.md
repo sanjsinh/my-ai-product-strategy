@@ -60,21 +60,33 @@ by validating recurring, non-sensitive patterns—such as how teams identify dec
 
 ### 1. Platform Encroachment
 **Attacker:**
+Microsoft Team
 **Vector:**
+Meeting summaries and Task suggestions
 **Time-to-threat:**
+6 months
 **% of value at risk:**
+50% to 70%
 
 ### 2. Vertical Competitor
 **Attacker:**
+Fathom — focused on capturing and operationalizing customer meetings for sales and customer-success teams.
 **Vector:**
+Meeting summaries and assigning tasks to users based on the meeting summary
 **Time-to-threat:**
+12 months
 **% of value at risk:**
+25% - 40%
 
 ### 3. Adjacent Expansion
 **Attacker:**
+Microsoft Teams
 **Vector:**
+Meeting summaries and Task suggestions
 **Time-to-threat:**
+6 months
 **% of value at risk:**
+50% to 70%
 
 ---
 
@@ -82,9 +94,18 @@ by validating recurring, non-sensitive patterns—such as how teams identify dec
 
 *Your partner played the Big Tech attacker. What was their plan to kill you?*
 
-**Attacker:**
-**Attack vector (target the weakest loop):**
-**Weeks 1-4 - what they ship:**
-**Weeks 5-8 - how they poach users:**
-**Weeks 9-12 - why users don't come back:**
+**Attacker:** Microsoft 
+**Attack vector (target the weakest loop):** Meeting summaries and Task suggestions
+**Weeks 1-4 - what they ship:** meeting recaps, suggested tasks, and follow-ups
+**Weeks 5-8 - how they poach users:** could poach users by bundling AI meeting recaps, suggested tasks, and follow-ups into the collaboration suite they already use. Users may prefer that built-in experience if it works well enough and avoids another app, another integration, or extra cost
+**Weeks 9-12 - why users don't come back:** 
+Users may not come back if the product doesn’t become a trusted habit that saves them effort. For your collaboration app, the main reasons could be:
+- The brief misses important work or includes too much noise, so users stop relying on it.
+- Meeting prep feels generic or repeats information they can already find in Webex, Teams, or email.
+- Suggestions don’t lead to completed follow-through—users still have to chase people and update tasks themselves.
+- Context is incomplete because key messages, meetings, or tasks aren’t connected.
+- Users have to correct the same mistakes repeatedly, and the product doesn’t learn their preferences.
+- It adds friction by making users open another app or manage another integration.
+- Trust breaks when the AI invents an owner, date, or decision, or surfaces information the user shouldn’t see.
 **Your defense:**
+My best defense is to prove that the product improves cross-workflow follow-through: it reliably connects messages, meetings, and tasks, shows what needs attention, and helps users close commitments. 
