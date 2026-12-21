@@ -10,7 +10,7 @@
 | **Correction** | Do users fix AI outputs? Is that signal captured and reused? | No capture | Automated retraining | _4_/5 |
 | **Preference** | Does the product learn individual / team preferences over time? | Stateless | Deep personalization | _5_/5 |
 | **Domain Context** | Does usage in one area improve quality in adjacent areas? | Siloed | Cross-domain transfer | _3_/5 |
-| **Network** | Does each new user / team make the product better for everyone? | Isolated | Strong network effects | 3__/5 |
+| **Network** | Does each new user / team make the product better for everyone? | Isolated | Strong network effects | 3/5 |
 
 Data Flywheel Scorer, Module 2
 
