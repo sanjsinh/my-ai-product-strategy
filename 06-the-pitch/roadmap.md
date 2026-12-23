@@ -647,5 +647,17 @@ Approve **$250,000, two engineers, and one PM for three months** to instrument a
 *Your 3-sentence AI strategy from Module 1 vs. what you'd say now:*
 
 **M1 baseline:**
+**Module 1 framed the product as an AI-powered collaboration experience. The strategy now frames it as a testable bet on improving follow-through across messages, meetings, and tasks.**
+
+The biggest changes are:
+
+- **From features to an outcome:** Daily briefs and meeting prep are now means to help users close commitments, with proposed pilot measures for repeat use, prep time, and task completion.
+- **From assumed moat to an unproven loop:** The defense is now the cross-workflow follow-through loop, but the strategy acknowledges that preference learning is broken in an example case and the network-intelligence loop is missing.
+- **From AI cost estimate to an economics question:** You’ve added model-tier routing and a $1.87 AI cost estimate, but the stated 80% margin needs reconciliation with pricing and full costs.
+- **From generic confidence to governance:** The strategy now includes confidence tiers, human review, correction capture, escalation triggers, and audit cadence ideas. Reliability targets and production controls still need definition.
+- **From broad ambition to staged investment:** The roadmap now calls for a time-boxed pilot, explicit success/kill gates, and a defined ask of $250,000 plus two engineers and one PM for three months.
+
+So, Module 1 asks **“What AI collaboration product should we build?”** 
 
 **Now:**
+The current strategy asks **“Can Webex prove that cross-workflow AI follow-through creates enough user and business value to justify scaling?”**
