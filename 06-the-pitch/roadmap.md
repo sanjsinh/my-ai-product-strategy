@@ -621,18 +621,27 @@ No user mappings were supplied; no mapping disagreements.
 ## Board Pitch
 
 **Thesis (1 sentence):**
+Invest three months in proving that Webex can help knowledge workers complete more commitments by connecting the messages, meetings, and tasks they already use.
 
 **The case:**
-1. Why now:
-2. What's defensible:
-3. The economics:
+1. **Why now:** Collaboration suites are already putting AI into everyday meeting and messaging workflows: Microsoft Teams offers AI recaps and action suggestions, while Google Meet can produce notes and suggested next steps. This makes basic summaries easier to match and raises the cost of waiting; the opening is to test whether Webex can win on follow-through across a workday. [Microsoft Teams recap](https://support.microsoft.com/en-us/teams/meetings-events/recap-a-teams-meeting), [Google Meet AI notes](https://workspace.google.com/solutions/ai/ai-note-taking/)
+2. **What’s defensible:** The proposed moat is the **cross-workflow follow-through loop** in M2: connect messages, meetings, and tasks, then use reviewed corrections to improve what the brief surfaces. The current 15/20 flywheel score is not yet demonstrated: the network-intelligence loop is marked missing, and the customer-escalation preference is a known broken loop. The near-term proof is whether fixing that loop measurably improves relevance and action completion.
+3. **The economics:** **$1.87 AI COGS per user per month** against a proposed $9.35 price implies 80% gross margin only if $1.87 includes all cost of service. The current $2.35 price and 75% margin imply about $0.59 COGS, so the stated 75% → 80% margin improvement does not reconcile without a clarified cost and pricing bridge. If AI COGS alone doubles to $3.74 at $9.35 revenue, gross margin falls to 60% before any other costs. The model cascade limits frontier use to about three calls per user monthly, but actual usage, power-user costs, and willingness to pay still need pilot evidence.
 
 **The risks:**
-1. Trust / failure modes:
-2. Scale / governance:
-3. Competitive:
+1. **Trust / failure modes:** The most damaging failure is exposing restricted content or presenting an unsupported owner, date, or commitment as fact. M4 has confidence tiers, source review, and human confirmation for uncertain consequential actions, but the reliability target is blank and the nine-row dataset is too small to establish safety. Expand the adversarial set, measure source support and attribution separately, and pause affected workflows after a serious access or commitment error.
+2. **Scale / governance:** At 10× usage, inference cost, permission enforcement, correction review, and monitoring could grow faster than the product’s value. M5 has an identified correction path, but the network loop is not working and governance owners, review thresholds, and production controls are not specified. Keep the pilot read-only except for user-confirmed actions; make permission, retention, audit, and rollback readiness gates for expansion.
+3. **Competitive:** Microsoft could bundle good-enough meeting summaries and task suggestions into Teams, removing the reason to try a separate experience. The kill condition should be explicit: if fewer than half of pilot users use the brief at least three days a week, or action completion fails to improve by 10 percentage points after the pilot, stop scaling the current bet; if meeting-prep time does not fall by 20%, stop expanding prep.
 
 **The ask:**
+Approve **$250,000, two engineers, and one PM for three months** to instrument and run the pilot, validate the core read-only workflows, and return with adoption, follow-through, trust, and actual cost results. Fund this by pausing the **H3 weekly archive and cross-workflow preference expansion**, plus any broader autonomous action work, until the core loop clears its gates. This is a proposed allocation; the strategy does not identify a specific portfolio initiative that leadership would defer.
+
+## Presenter coaching notes
+
+- **Opening line (literally say this first):** “I’m asking for three months to prove Webex can help teams close more commitments across the work they already do.”
+- **If you only get 60 seconds:** Webex should test whether connecting messages, meetings, and tasks improves follow-through, which is harder to defend than summaries alone but more valuable if proven. The biggest risks are weak differentiation and unvalidated economics: the stated 80% margin does not reconcile unless $1.87 includes all costs. I’m asking for $250,000 and a three-person team for three months, with the weekly archive and broader automation paused until the pilot proves repeat use and measurable impact.
+- **The one question they’ll ask first:** “Why should we fund this instead of improving Webex’s existing collaboration workflows?” **Answer:** “We should fund it only as a time-boxed test of whether cross-workflow follow-through improves enough to retain users; if the adoption and action-completion gates are missed, we stop rather than broaden the feature set.”
+
 
 ## M1 Baseline vs. Now
 *Your 3-sentence AI strategy from Module 1 vs. what you'd say now:*
