@@ -565,28 +565,58 @@ the evidence presented.
 
 ## Roadmap
 
-### Horizon 1 — Now (0-3 months)
-*Quick wins. Ship with existing capabilities.*
+### Horizon 1, Ship (0–4 weeks)
 
-| Initiative | Metric | Confidence |
-|-----------|--------|-----------|
-| | | H / M / L |
-| | | H / M / L |
+| Initiative | Strategy Component | Why it ships now | Confidence |
+|---|---|---|---|
+| Define event instrumentation | Bet | Establishes baseline and tracks whether the core brief and prep workflows improve follow-through. | H |
+| Lock pilot scope | Bet | Keeps the first release focused on the workflows named in the bet. | H |
+| Select pilot teams and measure baseline | Bet | Creates a Webex-heavy cohort and a before-state for pilot evaluation. | H |
+| Connect authorized read-only sources | Guardrails | Access enforcement and source links are prerequisites for trustworthy cross-workflow context. | M |
+| Build personalized My Day screen | Bet | Makes the core collaboration workflow visible in one place. | H |
+| Build prioritized daily brief | Bet | Directly tests regular use of messages and email organized by priority. | H |
+| Separate attention from urgent work | Bet | Helps users handle important, non-critical work without blurring urgency. | H |
+| Expand golden and adversarial datasets | Contract | Covers stale context, attribution, dates, and access boundaries before pilot use. | H |
+| Implement uncertainty and escalation UX | Contract | Makes uncertainty visible and routes consequential claims for review. | H |
 
-### Horizon 2 — Next (3-9 months)
-*Bets. Requires new capabilities or integrations.*
+### Horizon 2, Validate (1–3 months)
 
-| Initiative | Metric | Confidence |
-|-----------|--------|-----------|
-| | | H / M / L |
-| | | H / M / L |
+| Initiative | Strategy Component | Hypothesis | Kill Criteria | Confidence |
+|---|---|---|---|---|
+| Build meeting and call preparation | Bet | Contextual prep will reduce time spent getting ready for calls and meetings. | If median prep time has not fallen by 20% by the end of the pilot, stop expanding prep features. | M |
+| Show both sides of coworker follow-ups | Moat | Connecting messages and tasks will help users close commitments across workflows. | If owner and follow-up direction are wrong in more than 5% of reviewed pilot items, stop and fix attribution before expanding. | M |
+| Add AI work acceleration suggestions | Bet | Editable summaries, reply drafts, and action extraction will speed up routine collaboration. | If fewer than 30% of suggestions are used or meaningfully edited by pilot users, stop expanding the suggestion set. | M |
+| Build end-of-day wrap and next-day focus | Bet | A concise completed-task count and next-day focus will improve task completion. | If wrap users do not complete more planned tasks than non-users by pilot end, stop extending the recap workflow. | M |
+| Run the four-week instrumented pilot | Bet | Regular use of the brief and prep will improve collaboration follow-through. | If fewer than half of pilot users use the brief at least three days per week by week 11, stop the bet. | M |
+| Measure action completion against baseline | Bet | Better context and follow-up visibility will raise completion within 48 hours. | If completion does not improve by at least 10 percentage points by week 11, stop scaling follow-up features. | M |
+| Measure meeting-prep time against baseline | Bet | Meeting context will reduce median preparation time. | If median prep time is not at least 20% lower by week 11, stop scaling meeting prep. | M |
+| Review quality and incidents weekly | Contract | Source support, task correctness, and access checks can meet the reliability bar in real use. | If a critical access or unsupported-commitment incident remains unresolved at week 11, stop expansion. | M |
+| Validate the correction loop | Contract | Reviewed corrections will reduce repeated extraction and ranking errors. | If repeated errors do not decline on the fixed evaluation set by week 11, stop using corrections to update preferences. | M |
+| Review go, revise, or stop decision | Bet | Pilot results can determine whether the product improves the target workflow enough to continue. | If adoption and follow-through gates are missed at week 12, stop the current bet or rewrite it. | H |
+| Validate AI unit economics | Margin | Usage-based cost data will show whether the model cascade supports the margin target. | If observed AI cost cannot support the target margin at pilot usage by week 12, stop scaling the current routing plan. | M |
+| Add user-confirmed follow-up actions | Moat | Confirmed actions will help users close commitments while preserving control. | If confirmation does not improve completion without increasing consequential errors by week 12, stop the action feature. | M |
+| Productionize integrations and controls | Guardrails | Permission sync, retention, deletion, audit, and rollback controls are required for production use. | If the production-readiness review finds unresolved access or deletion gaps, stop rollout. | M |
+| Establish ongoing quality and cost reviews | Guardrails | Regular reviews will catch drift, incidents, and cost changes after launch. | If named owners and review thresholds are not active before rollout, stop production expansion. | M |
 
-### Horizon 3 — Bet (9-18 months)
-*Moonshots. High uncertainty, high potential.*
+### Horizon 3, Explore (3–6 months)
 
-| Initiative | Metric | Confidence |
-|-----------|--------|-----------|
-| | | H / M / L |
+| Initiative | Strategy Component | What must be true first | Confidence |
+|---|---|---|---|
+| Build weekly summary and archive | Bet | Daily wrap is useful, retained data follows the agreed policy, and users want a weekly view. | L |
+| Extend preference learning across workflows | Moat | Corrections are validated, opt-in controls work, and the correction loop improves the initial brief. | L |
+
+### Unmapped (cut or rethink)
+
+| Initiative | Why it’s unmapped | Recommendation |
+|---|---|---|
+| Validate provider portability | The strategy already marks portability “Ready,” and this initiative has no named fallback or cost, latency, or quality advantage to test. | Rethink as a bounded replacement test with a specific savings or resilience target. |
+
+### Mapping Disagreements
+
+No user mappings were supplied; no mapping disagreements.
+
+**Horizon balance:** H2 is the most crowded; H1 needs clearer build owners and reliability targets to make the core release executable. **H3 bet to protect:** preference learning across workflows, once the correction loop is proven. **Kill today:** the standalone provider portability test until a fallback provider has a measurable advantage.
+
 
 ## Board Pitch
 
