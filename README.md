@@ -1,4 +1,4 @@
-# Webex App, which is a colaboration tool similar to Slack or Teams
+# Collaboration App, which is a colaboration tool similar to Slack or Teams
 
 > Knowledge workers can turn fragmented messages, tasks, and meetings into focused progress with an AI collaborator that organizes context, prepares them for conversations, and keeps work moving.**
 
